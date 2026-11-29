@@ -39,3 +39,5 @@
 /SinkSharp.RedisHistoryTest/obj/
 /SinkSharp.WebhookAlertSample/obj/
 /SinkSharp.RedisHistoryTest/bin/
+/SinkSharp.RequestLoggingSample/bin/
+/SinkSharp.RequestLoggingSample/obj/

@@ -17,6 +17,7 @@ Complete working samples covering every use case. Each sample is self-contained 
 | **SinkSharp.ScopedLoggingSample** | Correlation through 3 services, parallel tasks, nested scopes | `dotnet run -f net10.0` → https://localhost:5001/sinksharp/dashboard |
 | **SinkSharp.MultiPodSample** | Both dashboard options — single pod + Redis multi-pod | `dotnet run -f net10.0` → https://localhost:{port}/sinksharp/dashboard |
 | **SinkSharp.AzureSample** | Azure enricher — App Service, AKS, Container Apps | `dotnet run -f net10.0` → https://localhost:5001 |
+| **SinkSharp.RequestLoggingSample** | `.WithProperty`, `UseSinkSharpRequestLogging`, `PushProperty` (Core 1.2.0) | `dotnet run -f net10.0` → https://localhost:56201 |
 
 ---
 
@@ -100,6 +101,16 @@ dotnet run -f net10.0
 - AKS / Container Apps: K8sPodName, K8sNamespace
 - Local simulation with PowerShell env vars
 - Deploy yaml and bicep files in `deploy/`
+
+### SinkSharp.RequestLoggingSample — Request Logging & Static Properties (Core 1.2.0)
+- `.WithProperty(key, value)` — a fixed property stamped on every event
+- `app.UseSinkSharpRequestLogging(opts => ...)` — one summary line per request, with
+  `MessageTemplate`, `GetLevel`, `EnrichDiagnosticContext`, and `IncludeQueryInRequestPath`
+  all demonstrated
+- The summary line still logs (at Error) when a request throws — try `GET /boom`
+- `GetLevel` promoting a slow-but-successful request to Warning — try `GET /slow`
+- `PushProperty` via `ILoggerFactory.CreateLogger(...)` cast to `ISinkSharpLogger` — the
+  pattern to use in a DI app, since the generic `ILogger<T>` DI hands you doesn't expose it
 
 ---
 

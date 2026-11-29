@@ -19,9 +19,9 @@
 //     AddSinkSharpTracing() → HTTP request spans → same OTLP endpoint
 //                             span events (Activity.AddEvent) visible in Jaeger Logs tab
 //
-//   Key benefit: PII masking runs IN-PROCESS before any data leaves the app.
-//   Serilog, NLog, and the standard MEL bridge all require Collector-side redaction —
-//   meaning PII reaches the network. SinkSharp masks it on the drainer thread first.
+//   Key benefit: PII masking runs IN-PROCESS before any data leaves the app,
+//   rather than relying on Collector-side redaction, which would mean PII
+//   reaches the network first. SinkSharp masks it on the drainer thread first.
 //
 // ── THREE BACKENDS — same code, change OTEL_BACKEND only ────────────────────
 //

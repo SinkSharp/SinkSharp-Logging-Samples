@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net9.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Items 9/11 ship in Core 1.2.0 — bump this once 1.2.0 is published to NuGet. -->
+    <PackageReference Include="SinkSharp.Core" Version="1.2.0" />
+    <PackageReference Include="SinkSharp.Sinks.Console" Version="1.0.1" />
+    <PackageReference Include="SinkSharp.Sinks.File" Version="1.0.2" />
+    <PackageReference Include="System.Text.Encodings.Web" Version="10.0.15" />
+  </ItemGroup>
+</Project>
