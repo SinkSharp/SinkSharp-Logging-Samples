@@ -38,6 +38,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SinkSharp.WebhookAlertSampl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SinkSharp.RequestLoggingSample", "SinkSharp.RequestLoggingSample\SinkSharp.RequestLoggingSample.csproj", "{C267A021-33F8-42A4-8310-F52266A00746}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SinkSharp.KafkaSample", "SinkSharp.KafkaSample\SinkSharp.KafkaSample.csproj", "{D34E7A12-4F6B-4C3D-9E8A-1B2C3D4E5F60}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -116,6 +118,10 @@ Global
 		{C267A021-33F8-42A4-8310-F52266A00746}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C267A021-33F8-42A4-8310-F52266A00746}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C267A021-33F8-42A4-8310-F52266A00746}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D34E7A12-4F6B-4C3D-9E8A-1B2C3D4E5F60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D34E7A12-4F6B-4C3D-9E8A-1B2C3D4E5F60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D34E7A12-4F6B-4C3D-9E8A-1B2C3D4E5F60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D34E7A12-4F6B-4C3D-9E8A-1B2C3D4E5F60}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

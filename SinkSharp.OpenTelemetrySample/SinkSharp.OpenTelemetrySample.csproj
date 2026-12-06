@@ -7,10 +7,10 @@
     <RootNamespace>SinkSharp.OpenTelemetrySample</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="SinkSharp.Core" Version="1.0.11" />
+    <PackageReference Include="SinkSharp.Core" Version="1.2.1" />
     <PackageReference Include="SinkSharp.Sinks.Console" Version="1.0.1" />
     <PackageReference Include="SinkSharp.Sinks.Dashboard" Version="1.1.0" />
-	<PackageReference Include="SinkSharp.Sinks.OpenTelemetry" Version="1.0.1" />
+	<PackageReference Include="SinkSharp.Sinks.OpenTelemetry" Version="1.0.4" />
 
      <!--
       OTel instrumentation packages — used in the AddSinkSharpTracing callback.

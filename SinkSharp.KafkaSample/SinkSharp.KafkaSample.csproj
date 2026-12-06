@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net10.0;net9.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <!--
+      Every other sample references published NuGet packages. SinkSharp.Sinks.Kafka hasn't
+      been published yet, so this one points at the in-repo project instead — it won't
+      restore from nuget.org until v1.0.0 ships. Once it's published, swap these two for
+      <PackageReference Include="SinkSharp.Core" Version="1.0.11" /> and
+      <PackageReference Include="SinkSharp.Sinks.Kafka" Version="1.0.0" />, matching every
+      other sample in this folder.
+    -->
+    
+	  <PackageReference Include="SinkSharp.Core" Version="1.2.1" />
+	  <PackageReference Include="SinkSharp.Sinks.Kafka" Version="1.0.0" />
+    <PackageReference Include="SinkSharp.Sinks.Console" Version="1.0.1" />
+  </ItemGroup>
+</Project>

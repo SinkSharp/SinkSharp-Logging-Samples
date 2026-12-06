@@ -176,21 +176,24 @@ app.UseSinkSharpDashboard("/sinksharp/dashboard");
 
 ## Install
 
+Each command below installs the latest published version — see the root
+[README's package table](../README.md#packages) or NuGet for current version numbers.
+
 ```bash
 # Core (required)
-dotnet add package SinkSharp.Core                   # 1.0.11
+dotnet add package SinkSharp.Core
 
 # Sinks
-dotnet add package SinkSharp.Sinks.Console           # 1.0.1
-dotnet add package SinkSharp.Sinks.File              # 1.0.2
-dotnet add package SinkSharp.Sinks.Dashboard         # 1.1.0
-dotnet add package SinkSharp.Sinks.Dashboard.Redis   # 1.0.0  — optional, multi-pod backplane
-dotnet add package SinkSharp.Sinks.OpenTelemetry     # 1.0.1  — optional, OTLP export
-dotnet add package SinkSharp.Sinks.Slack             # 1.0.0  — optional, push alerts
-dotnet add package SinkSharp.Sinks.MicrosoftTeams    # 1.0.0  — optional, push alerts
+dotnet add package SinkSharp.Sinks.Console
+dotnet add package SinkSharp.Sinks.File
+dotnet add package SinkSharp.Sinks.Dashboard
+dotnet add package SinkSharp.Sinks.Dashboard.Redis   # optional, multi-pod backplane
+dotnet add package SinkSharp.Sinks.OpenTelemetry     # optional, OTLP export
+dotnet add package SinkSharp.Sinks.Slack             # optional, push alerts
+dotnet add package SinkSharp.Sinks.MicrosoftTeams    # optional, push alerts
 
 # Enrichers
-dotnet add package SinkSharp.Enrichers.Azure         # 1.0.0
+dotnet add package SinkSharp.Enrichers.Azure
 ```
 
 ---
