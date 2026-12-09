@@ -42,3 +42,6 @@
 /SinkSharp.RequestLoggingSample/bin/
 /SinkSharp.RequestLoggingSample/obj/
 /SinkSharp.KafkaSample/obj/
+/SinkSharp.KafkaSample/bin/
+/SinkSharp.NatsSample/bin/
+/SinkSharp.NatsSample/obj/

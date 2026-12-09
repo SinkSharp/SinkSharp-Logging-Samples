@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFrameworks>net10.0;net9.0</TargetFrameworks>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+	<ItemGroup>
+		<!--
+      SinkSharp.Sinks.NATS hasn't been published yet, so this points at the in-repo projects
+      instead of a PackageReference — swap these two for
+      <PackageReference Include="SinkSharp.Core" Version="1.2.1" /> and
+      <PackageReference Include="SinkSharp.Sinks.NATS" Version="1.0.0" /> once it ships, matching
+      every other sample in this folder.
+    -->
+		<PackageReference Include="SinkSharp.Core" Version="1.2.1" />
+		<PackageReference Include="SinkSharp.Sinks.NATS" Version="1.0.0" />
+		<PackageReference Include="SinkSharp.Sinks.Console" Version="1.0.1" />
+	</ItemGroup>
+</Project>

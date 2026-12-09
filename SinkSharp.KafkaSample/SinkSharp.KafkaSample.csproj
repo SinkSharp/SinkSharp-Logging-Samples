@@ -16,7 +16,7 @@
     -->
     
 	  <PackageReference Include="SinkSharp.Core" Version="1.2.1" />
-	  <PackageReference Include="SinkSharp.Sinks.Kafka" Version="1.0.0" />
+	  <PackageReference Include="SinkSharp.Sinks.Kafka" Version="1.0.1" />
     <PackageReference Include="SinkSharp.Sinks.Console" Version="1.0.1" />
   </ItemGroup>
 </Project>
